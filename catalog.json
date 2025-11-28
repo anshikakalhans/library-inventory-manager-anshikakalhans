@@ -1,0 +1,20 @@
+[
+    {
+        "title": "Python Basics",
+        "author": "John Doe",
+        "isbn": "101",
+        "status": "available"
+    },
+    {
+        "title": "Data Structures",
+        "author": "Jane Smith",
+        "isbn": "202",
+        "status": "available"
+    }
+]
+
+
+
+
+
+
